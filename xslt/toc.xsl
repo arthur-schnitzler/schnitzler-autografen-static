@@ -74,7 +74,7 @@
                                         </td>
                                         <td>
                                             <xsl:value-of
-                                                select=".//tei:titleStmt/tei:title[1]/text()"/>
+                                                select=".//tei:titleStmt/tei:title[@level='a']/text()"/>
                                         </td>
                                         <td>
                                             <xsl:value-of select="tokenize($full_path, '/')[last()]"
