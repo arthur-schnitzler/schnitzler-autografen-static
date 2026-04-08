@@ -30,8 +30,11 @@
                 <main class="flex-shrink-0 flex-grow-1">
                     <div class="container">
                         <xsl:call-template name="one_time_alert"/>
-                        <h1><xsl:value-of select="$project_short_title"/></h1>
-                        <h2><xsl:value-of select="$project_title"/></h2>
+                        <h1><xsl:value-of select="$project_title"/></h1>
+                        <p>Die vorliegende Seite stellt den Versuch dar, alle überlieferten Manuskripte von Schnitzler und auch 
+                            die Briefe an ihn an einer Stelle zu versammeln. Sie befindet sich im Aufbau. Für die Vollständigkeit
+                            der Daten wird keine Garantie übernommen.</p>
+                        
                         <div class="text-center p-4">
                             <xsl:call-template name="blockquote"/>
                         </div>
