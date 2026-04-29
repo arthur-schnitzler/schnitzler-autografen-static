@@ -119,32 +119,14 @@
                         </xsl:call-template>
                     </head>
 
-                    <body class="d-flex flex-column h-100">
-                        <xsl:call-template name="nav_bar"/>
-                        <main class="flex-shrink-0 flex-grow-1">
-                            <nav style="--bs-breadcrumb-divider: '>';" aria-label="breadcrumb" class="ps-5 p-3">
-                                <ol class="breadcrumb">
-                                    <li class="breadcrumb-item">
-                                        <a href="index.html"><xsl:value-of select="$project_short_title"/></a>
-                                    </li>
-                                    <li class="breadcrumb-item">
-                                        <a href="listperson.html"><xsl:value-of select="$doc_title"/></a>
-                                    </li>
-                                </ol>
-                            </nav>
-                            <div class="container">
-                                <h1>
-                                    <xsl:value-of select="$name"/>
-                                </h1>
+                    <body class="page">
+                        <div class="hfeed site" id="page">
+                            <xsl:call-template name="nav_bar"/>
+                            <div style="max-width: 2000px; margin: 0 auto;">
                                 <xsl:call-template name="person_detail"/>
-                                <div class="text-center p-4">
-                                    <xsl:call-template name="blockquote">
-                                        <xsl:with-param name="pageId" select="$filename"/>
-                                    </xsl:call-template>
-                                </div> 
                             </div>
-                        </main>
-                        <xsl:call-template name="html_footer"/>
+                            <xsl:call-template name="html_footer"/>
+                        </div>
                     </body>
                 </html>
             </xsl:result-document>
